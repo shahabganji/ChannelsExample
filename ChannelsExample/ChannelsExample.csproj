@@ -25,7 +25,7 @@
         <PackageReference Include="SixLabors.Fonts" Version="1.0.0-beta0013" />
         <PackageReference Include="SixLabors.Shapes" Version="1.0.0-beta0009" />
         <PackageReference Include="SixLabors.Shapes.Text" Version="1.0.0-beta0009" />
-        <PackageReference Include="YamlDotNet" Version="8.1.2" />
+        <PackageReference Include="YamlDotNet" Version="18.1.2" />
     </ItemGroup>
 
     <ItemGroup>
